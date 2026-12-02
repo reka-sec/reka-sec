@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Bannière du profil GitHub de reka-sec</title>
+  <desc id="desc">Bannière sombre aux accents cyan et violet pour un profil d’apprentissage en cybersécurité.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#10152c"/>
+      <stop offset="1" stop-color="#19102c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#32d6ff"/>
+      <stop offset="1" stop-color="#b879ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8aa4c8" stroke-opacity=".09" stroke-width="1"/>
+      <circle cx="1" cy="1" r="1" fill="#8aa4c8" fill-opacity=".18"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="156" r="150" fill="#7e5bff" opacity=".10"/>
+  <circle cx="1010" cy="156" r="104" fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="1.5"/>
+  <circle cx="1010" cy="156" r="76" fill="none" stroke="#42d9ff" stroke-opacity=".4" stroke-dasharray="5 9" stroke-width="1.5"/>
+  <path d="M910 155h36l18-34 34 70 21-40h85" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".9"/>
+  <circle cx="1010" cy="156" r="5" fill="#d5faff" filter="url(#glow)"/>
+  <path d="M48 54h46" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="48" y="138" fill="#f4f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="1">REKA-SEC</text>
+  <text x="51" y="184" fill="#b9c9e2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500">CYBERSÉCURITÉ · APPRENTISSAGE · LABORATOIRES</text>
+  <text x="51" y="229" fill="#83e7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing=".6">J’apprends en construisant, je progresse en documentant.</text>
+  <rect x="48" y="264" width="122" height="28" rx="14" fill="#152b40" stroke="#32d6ff" stroke-opacity=".45"/>
+  <text x="109" y="283" fill="#c4f4ff" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1">EN FORMATION</text>
+  <path d="M1128 44v28m-14-14h28" stroke="#9c8bff" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="1142" cy="260" r="3" fill="#32d6ff"/>
+  <circle cx="1104" cy="278" r="2" fill="#b879ff"/>
+  <circle cx="1164" cy="224" r="2" fill="#32d6ff"/>
+</svg>
